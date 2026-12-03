@@ -41,15 +41,14 @@ desktop application for keeping that straight.
 
 ## Guides
 
-- **[Quickstart](docs/PromptingHelperQuickstart.pdf)** (PDF, 16 pages): from the download to a
+- **[Quickstart](docs/PromptingHelperQuickstart.pdf)** (PDF, 17 pages): from the download to a
   first picture — install, ComfyUI, the Crosspost Helper, the browser extension, a first
   character, models from Civitai and a first job.
 - **[Overview](docs/PromptingHelperOverview.pdf)** (PDF, 11 pages): what the app does, on a few
   pages.
-- **[User guide](docs/PromptingHelperGuide.pdf)** (PDF, 145 pages): the whole app, chapter by
-  chapter, from the first install to a finished storyboard. The chapters are Getting Started,
-  Prompt Builder, Characters, Model Library, Workflows, Example Images, Regions, References &
-  Masks, AI Analysis, Lineup & Tuning, Canvas, Storyboard, and Backup & Moving.
+- **User guide** (PDF, 315 pages) — [English](docs/PromptingHelperGuide.pdf) · [Deutsch](docs/PromptingHelperGuide.de.pdf) · [Italiano](docs/PromptingHelperGuide.it.pdf): the whole app,
+  chapter by chapter, from the first install to a finished storyboard. The chapters are
+  Getting Started, Prompt Builder, Characters, Model Library, Workflows, Styles, Example Images, Mix Board, Regions, References & Masks, AI Analysis, Lineup, Tuning & AI check, Flows, Video & Post, Canvas, Storyboard, The Phone, Floating HUD, Claude in the App, and Backup & Moving.
 
 ## Install
 
