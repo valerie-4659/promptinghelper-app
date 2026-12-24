@@ -41,14 +41,14 @@ desktop application for keeping that straight.
 
 ## Guides
 
-- **[Quickstart](docs/PromptingHelperQuickstart.pdf)** (PDF, 17 pages): from the download to a
-  first picture — install, ComfyUI, the Crosspost Helper, the browser extension, a first
-  character, models from Civitai and a first job.
-- **[Overview](docs/PromptingHelperOverview.pdf)** (PDF, 11 pages): what the app does, on a few
+- **[Quickstart](docs/PromptingHelperQuickstart.pdf)** (PDF, 11 pages): from the download to a
+  first picture — install, ComfyUI set up for you, a checkpoint, a first job, a character,
+  Draft and Prod, and keeping the picture.
+- **[Overview](docs/PromptingHelperOverview.pdf)** (PDF, 13 pages): what the app does, on a few
   pages.
-- **User guide** (PDF, 315 pages) — [English](docs/PromptingHelperGuide.pdf) · [Deutsch](docs/PromptingHelperGuide.de.pdf) · [Italiano](docs/PromptingHelperGuide.it.pdf): the whole app,
+- **User guide** (PDF, 434 pages) — [English](docs/PromptingHelperGuide.pdf): the whole app,
   chapter by chapter, from the first install to a finished storyboard. The chapters are
-  Getting Started, Prompt Builder, Characters, Model Library, Workflows, Styles, Example Images, Mix Board, Regions, References & Masks, AI Analysis, Lineup, Tuning & AI check, Flows, Video & Post, Canvas, Storyboard, The Phone, Floating HUD, Claude in the App, and Backup & Moving.
+  Getting Started, Dashboard, Jobs & Productions, The Current Job, Regions, References & Masks, Lineup, Tuning & AI check, Flows, Storyboard, Texts, Audio: Songs & Voiceovers, Canvas & Enlarge, Video, The Video Editor, The Sound Editor, Characters, Poses, Backgrounds, Wildcards & LUTs, Styles, Images, Mix Board, Model Library, Workflows & Generators, Machines, Settings, Services & Storage, The Phone, Floating HUD, Claude in the App, and Backup & Moving.
 
 ## Install
 
