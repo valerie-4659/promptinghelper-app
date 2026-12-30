@@ -63,7 +63,7 @@ can render by asking.
   and Prod, and keeping the picture.
 - **[Overview](docs/PromptingHelperOverview.pdf)** (PDF, 13 pages): what the app does, on a few
   pages.
-- **[User guide](docs/PromptingHelperGuide.pdf)** (PDF, 434 pages): the whole app,
+- **[User guide](docs/PromptingHelperGuide.pdf)** (PDF, 463 pages): the whole app,
   chapter by chapter, from the first install to a finished storyboard. The chapters are
   Getting Started, Dashboard, Jobs & Productions, The Current Job, Regions, References & Masks, Lineup, Tuning & AI check, Flows, Storyboard, Texts, Audio: Songs & Voiceovers, Canvas & Enlarge, Video, The Video Editor, The Sound Editor, Characters, Poses, Backgrounds, Wildcards & LUTs, Styles, Images, Mix Board, Model Library, Workflows & Generators, Machines, Settings, Services & Storage, The Phone, Floating HUD, Claude in the App, and Backup & Moving.
 
